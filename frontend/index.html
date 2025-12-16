@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>智能穿搭推荐系统</title>
+    <meta name="description" content="基于深度学习和知识图谱的智能穿搭推荐系统" />
+    <meta name="keywords" content="穿搭推荐,时尚,AI,深度学习,知识图谱" />
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    
+    <!-- Dify Chatbot Configuration -->
+    <script>
+      window.difyChatbotConfig = {
+        token: 'fz4hCT4nVLWa6PYR',
+        baseUrl: 'http://127.0.0.1',
+        systemVariables: {
+          // user_id: 'YOU CAN DEFINE USER ID HERE',
+          // conversation_id: 'YOU CAN DEFINE CONVERSATION ID HERE, IT MUST BE A VALID UUID',
+        },
+        userVariables: {
+          // avatar_url: 'YOU CAN DEFINE USER AVATAR URL HERE',
+          // name: 'YOU CAN DEFINE USER NAME HERE',
+        },
+      }
+    </script>
+    
+    <!-- Dify Chatbot Styles -->
+    <style>
+      #dify-chatbot-bubble-button {
+        background-color: #1C64F2 !important;
+      }
+      #dify-chatbot-bubble-window {
+        width: 34rem !important;
+        height: 60rem !important;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+    
+    <!-- Dify Chatbot Embed Script -->
+    <script
+      src="http://127.0.0.1/embed.min.js"
+      id="fz4hCT4nVLWa6PYR"
+      defer>
+    </script>
+  </body>
+</html>

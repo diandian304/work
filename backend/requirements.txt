@@ -1,0 +1,42 @@
+# ==================== Python 3.9 兼容的依赖包 ====================
+# 所有版本确保与Python 3.9兼容
+
+# FastAPI核心依赖
+fastapi==0.95.2                    # 兼容Python 3.9的FastAPI版本
+hypercorn==0.14.4                  # ASGI服务器（替代uvicorn），兼容Python 3.9
+python-multipart==0.0.6            # 文件上传支持
+
+# 数据库相关
+sqlalchemy==1.4.48                 # 兼容Python 3.9的SQLAlchemy版本
+pymysql==1.0.3                     # MySQL连接器
+cryptography==39.0.2               # 加密库，兼容Python 3.9
+neo4j==5.7.0                       # Neo4j驱动，兼容版本
+
+# 认证和安全
+python-jose[cryptography]==3.3.0   # JWT处理
+passlib[bcrypt]==1.7.4             # 密码哈希
+python-decouple==3.8               # 环境变量管理
+
+# 图片处理
+cloudinary==1.36.0                 # 云存储服务
+Pillow==9.5.0                      # 图片处理，兼容Python 3.9
+
+# 深度学习 (CPU版本，兼容Python 3.9)
+torch==1.13.1+cpu                  # PyTorch CPU版本
+torchvision==0.14.1+cpu            # TorchVision CPU版本
+transformers==4.21.3               # Hugging Face Transformers
+opencv-python==4.7.0.72            # 计算机视觉库
+
+# HTTP请求
+httpx==0.24.1                      # 异步HTTP客户端
+requests==2.28.2                   # HTTP库
+
+# 数据处理
+numpy==1.21.6                      # 数值计算，兼容Python 3.9
+pandas==1.5.3                      # 数据分析，兼容版本
+
+# 其他工具
+pydantic==1.10.24                  # 数据验证，兼容Python 3.9
+python-dotenv==0.21.1              # 环境变量加载
+
+
